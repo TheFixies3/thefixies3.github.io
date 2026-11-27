@@ -258,3 +258,7 @@ html[lang="en"] .tags > [data-l="fr"], html[lang="fr"] .tags > [data-l="en"] { d
 .sheet__fig { margin: 0 0 1.25rem; }
 .sheet__fig .sheet__img { margin-bottom: .5rem; }
 .sheet__fig figcaption { font-size: .875rem; color: var(--text-2); }
+
+/* The "looking for" line can wrap: keep it a soft rectangle, dot on the first line */
+.hero__seek { border-radius: 1rem; align-items: flex-start; line-height: 1.4; }
+.hero__seek .dot { margin-top: .45em; }
